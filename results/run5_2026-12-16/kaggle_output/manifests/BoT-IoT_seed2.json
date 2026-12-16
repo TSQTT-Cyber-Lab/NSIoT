@@ -1,0 +1,16 @@
+{
+ "dataset": "BoT-IoT",
+ "seed": 2,
+ "train": {
+  "n": 9316,
+  "sha256": "75ecce303cdc5846496c7c1aa4521436977f89b642f2b201156da42999fe55a0"
+ },
+ "val": {
+  "n": 3106,
+  "sha256": "ee931a281d996ec509e82ac309fc24146a9d6dc7367d99a5eab6ebd9355f6e1a"
+ },
+ "test": {
+  "n": 3106,
+  "sha256": "7a852ec6be61f0f6f0021c0d5b2bb89cda6fc393f6bfbe136f37895978ba1006"
+ }
+}

@@ -1,0 +1,4 @@
+model,tokens,params,latency_ms,train_s,epochs
+FT-Transformer (d=64),40,73861.2000,0.0791,182.2742,16.8000
+XGBoost,0,42253.8400,0.0121,2.4211,
+XGBoost (class-weighted),0,41390.4800,0.0122,2.4126,

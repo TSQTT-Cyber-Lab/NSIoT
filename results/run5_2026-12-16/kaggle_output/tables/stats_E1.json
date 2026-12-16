@@ -1,0 +1,41 @@
+{
+ "models": [
+  "FT-Transformer (d=64)",
+  "XGBoost",
+  "XGBoost (class-weighted)"
+ ],
+ "datasets": [
+  "BoT-IoT",
+  "CICIoT2023",
+  "Edge-IIoTset",
+  "IoT-23",
+  "TON_IoT"
+ ],
+ "mean_rank": {
+  "FT-Transformer (d=64)": 3.0,
+  "XGBoost": 1.2,
+  "XGBoost (class-weighted)": 1.8
+ },
+ "friedman_chi2": 8.400000000000006,
+ "friedman_p": 0.01499557682047766,
+ "pairwise": [
+  {
+   "pair": "FT-Transformer (d=64) vs XGBoost",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 0.1875,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "FT-Transformer (d=64) vs XGBoost (class-weighted)",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 0.1875,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "XGBoost vs XGBoost (class-weighted)",
+   "wilcoxon_p": 0.3125,
+   "holm_p": 0.3125,
+   "cliffs_delta": 0.12
+  }
+ ]
+}

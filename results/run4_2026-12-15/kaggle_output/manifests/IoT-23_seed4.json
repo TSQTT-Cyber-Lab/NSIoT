@@ -1,0 +1,16 @@
+{
+ "dataset": "IoT-23",
+ "seed": 4,
+ "train": {
+  "n": 12267,
+  "sha256": "7cf15da06e062626abc8265546aaa441f60acba2365a83a29c4beb10babf74a7"
+ },
+ "val": {
+  "n": 4089,
+  "sha256": "c1aa7cfce8db748c3d6e95d13323a90401a3856b6ad4aee8b5494e00893ae3e6"
+ },
+ "test": {
+  "n": 4090,
+  "sha256": "aa9c06a2c6fb26429de803db2ea82e0187f43184ac1d2fb0c7e9d7f642569294"
+ }
+}

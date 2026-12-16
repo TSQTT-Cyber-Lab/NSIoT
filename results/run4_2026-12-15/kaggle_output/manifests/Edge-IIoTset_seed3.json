@@ -1,0 +1,16 @@
+{
+ "dataset": "Edge-IIoTset",
+ "seed": 3,
+ "train": {
+  "n": 1032,
+  "sha256": "829b6571005be5e8f3088a97b37b07a6efd4730b21b317e6afcb6ce5595cd7f6"
+ },
+ "val": {
+  "n": 344,
+  "sha256": "eeb1f98c47bfcbb5b5e755074d22aa311cbb4a813e09b6aa73a2ba69b6b45aba"
+ },
+ "test": {
+  "n": 344,
+  "sha256": "48e9fffc0e1dacc1bfb5bf882ecc1d092b5d588da1dd595dba35b671a328bece"
+ }
+}

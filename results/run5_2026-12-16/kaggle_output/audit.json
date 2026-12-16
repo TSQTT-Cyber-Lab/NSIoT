@@ -1,0 +1,82 @@
+[
+ {
+  "dataset": "CICIoT2023",
+  "raw": 297091,
+  "unmapped_native": {},
+  "duplicates_removed": 15083,
+  "conflicts_removed": 226,
+  "after_clean": 281782,
+  "families_kept": [
+   "Benign",
+   "DoS",
+   "Recon",
+   "Exploit",
+   "Malware",
+   "Spoof"
+  ],
+  "families_dropped_lt_min": {},
+  "native_counts_after_clean": {
+   "DDoS-ACK_Fragmentation": 10000,
+   "DDoS-HTTP_Flood": 10000,
+   "DDoS-SlowLoris": 10000,
+   "DDoS-ICMP_Fragmentation": 9999,
+   "DDoS-UDP_Fragmentation": 9996,
+   "Benign": 9996,
+   "DoS-HTTP_Flood": 9996,
+   "Mirai-greip_flood": 9993,
+   "VulnerabilityScan": 9993,
+   "Mirai-udpplain": 9990,
+   "DictionaryBruteForce": 9988,
+   "Mirai-greeth_flood": 9982,
+   "DNS_Spoofing": 9928,
+   "Recon-OSScan": 9910,
+   "Recon-HostDiscovery": 9870,
+   "Recon-PortScan": 9838,
+   "DDoS-RSTFINFLOOD": 9386,
+   "DDoS-SYN_Flood": 9348,
+   "MITM-ArpSpoofing": 9244,
+   "DoS-SYN_Flood": 9219,
+   "DDoS-PSHACK_FLOOD": 9005,
+   "DDoS-ICMP_Flood": 8939,
+   "DDoS-UDP_Flood": 8488,
+   "DoS-UDP_Flood": 8426,
+   "DDoS-TCP_Flood": 8257,
+   "DDoS-SynonymousIP_Flood": 7762,
+   "DoS-TCP_Flood": 7307,
+   "BrowserHijacking": 5734,
+   "CommandInjection": 5388,
+   "SqlInjection": 5244,
+   "XSS": 3842,
+   "Backdoor_Malware": 3200,
+   "Recon-PingSweep": 2262,
+   "Uploading_Attack": 1252
+  },
+  "after_class_cap": 160556,
+  "used_e1": 40000,
+  "K": 6,
+  "family_counts_e1": {
+   "DoS": 19931,
+   "Exploit": 6252,
+   "Recon": 5546,
+   "Malware": 4534,
+   "Spoof": 2491,
+   "Benign": 1246
+  },
+  "groups": [
+   "ConnState",
+   "FwdVolume",
+   "PacketStats",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 39,
+  "notes": [
+   {
+    "cic_nonfinite_replaced": {
+     "Rate": 8
+    }
+   }
+  ]
+ }
+]

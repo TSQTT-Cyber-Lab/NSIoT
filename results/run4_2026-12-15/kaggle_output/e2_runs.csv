@@ -1,0 +1,241 @@
+source,target,model,seed,mcc,n_train,n_val,n_test,train_families,test_families,rules_accepted
+TON_IoT,TON_IoT,XGBoost,0,0.9635345335463762,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,MLP,0,0.9373579358060533,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former,0,0.9471536519575267,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former + Lcons,0,0.9471536519575267,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+IoT-23,IoT-23,XGBoost,0,0.854439398617752,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,MLP,0,0.8084278720782216,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former,0,0.8183830346327741,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former + Lcons,0,0.818413272770896,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,BoT-IoT,XGBoost,0,0.9916960418470064,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,MLP,0,0.9834002633920614,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former,0,0.9857778975737527,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former + Lcons,0,0.9838001081312873,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+TON_IoT,IoT-23,XGBoost,0,0.008562069778502886,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,MLP,0,0.30311271924882455,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former,0,0.23572863290844587,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former + Lcons,0,0.24975163603214193,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,BoT-IoT,XGBoost,0,-0.10243765979558561,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,MLP,0,0.3029371624918173,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former,0,0.03858014840545249,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former + Lcons,0,0.03228360471838882,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+IoT-23,TON_IoT,XGBoost,0,0.0028154954652323282,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,MLP,0,0.05854639490017916,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former,0,0.0059341105971942865,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former + Lcons,0,0.037526440898056214,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,BoT-IoT,XGBoost,0,0.04104893805915772,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,MLP,0,0.02927603950724231,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former,0,-0.11890086441089988,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former + Lcons,0,0.03538943600456807,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,TON_IoT,XGBoost,0,0.049465279825215466,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,MLP,0,0.10827635704301337,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former,0,0.0734677823364941,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former + Lcons,0,0.07348689216488916,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,IoT-23,XGBoost,0,0.18879055810004466,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,MLP,0,0.16129567776872256,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former,0,0.0935968583419758,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former + Lcons,0,0.09410003404816673,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+IoT-23 + BoT-IoT,TON_IoT,XGBoost,0,0.011812093917134739,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,MLP,0,0.16487566648412486,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former,0,-0.008676982702710457,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former + Lcons,0,-0.0071583097174524836,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+TON_IoT + BoT-IoT,IoT-23,XGBoost,0,-0.042477112956153584,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,MLP,0,0.16978768438080968,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former,0,0.04123009366517958,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former + Lcons,0,0.0758299864947857,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,XGBoost,0,0.025934002240031617,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,MLP,0,-0.007163649731535112,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former,0,-0.10487726520230968,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former + Lcons,0,-0.10927337479139827,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,TON_IoT,XGBoost,1,0.9600708359950102,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,MLP,1,0.9249108079638372,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former,1,0.9457904580728345,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former + Lcons,1,0.9457904580728345,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+IoT-23,IoT-23,XGBoost,1,0.8584322325294982,8177,2045,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,MLP,1,0.8443774977417535,8177,2045,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former,1,0.8516210222757856,8177,2045,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former + Lcons,1,0.8189016596174737,8177,2045,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,BoT-IoT,XGBoost,1,0.9947956763954982,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,MLP,1,0.9803537147585704,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former,1,0.9835742511684298,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former + Lcons,1,0.9835742511684298,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+TON_IoT,IoT-23,XGBoost,1,-0.052110152438894206,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,MLP,1,0.29813934678795967,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former,1,0.3746338821123337,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former + Lcons,1,0.29162057616192,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,BoT-IoT,XGBoost,1,0.32450880098080825,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,MLP,1,0.7912421340859084,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former,1,0.2946002741735927,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former + Lcons,1,-0.040447473968836446,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+IoT-23,TON_IoT,XGBoost,1,0.0027026590372599695,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,MLP,1,0.006867779296642752,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former,1,0.16028917859393318,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former + Lcons,1,0.1688099748124568,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,BoT-IoT,XGBoost,1,0.028749684328850732,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,MLP,1,0.032037675672098816,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former,1,0.027613792244642575,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former + Lcons,1,0.03231810668069141,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,TON_IoT,XGBoost,1,0.044273426146203984,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,MLP,1,0.1164053144855985,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former,1,0.07657809798954407,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former + Lcons,1,0.07650752144273547,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,IoT-23,XGBoost,1,0.15855007483106162,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,MLP,1,0.23956262383244364,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former,1,0.23667730998365233,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former + Lcons,1,0.23774959517761368,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+IoT-23 + BoT-IoT,TON_IoT,XGBoost,1,0.002227049682550022,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,MLP,1,0.1577718539508095,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former,1,0.16215603429355205,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former + Lcons,1,0.1613722524631663,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+TON_IoT + BoT-IoT,IoT-23,XGBoost,1,-0.01879333172279907,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,MLP,1,0.08787399461804238,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former,1,0.014919151870039211,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former + Lcons,1,0.024925104537698528,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,XGBoost,1,0.0190499418797937,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,MLP,1,0.2803885504988178,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former,1,0.45609313529564205,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former + Lcons,1,0.045884867161932456,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,TON_IoT,XGBoost,2,0.9616246175494012,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+TON_IoT,TON_IoT,MLP,2,0.9249477800185915,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+TON_IoT,TON_IoT,CG-Former,2,0.94676591692054,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+TON_IoT,TON_IoT,CG-Former + Lcons,2,0.9448262658030037,15052,3762,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+IoT-23,IoT-23,XGBoost,2,0.8531509025679405,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,MLP,2,0.8067549647097338,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former,2,0.8093638772382735,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former + Lcons,2,0.8089771827949896,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,BoT-IoT,XGBoost,2,0.9912096396434896,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,MLP,2,0.981201420034455,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former,2,0.9788016016512832,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former + Lcons,2,0.9784035406020741,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+TON_IoT,IoT-23,XGBoost,2,-0.16162160032930661,20001,4999,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT,IoT-23,MLP,2,0.26066604668083054,20001,4999,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT,IoT-23,CG-Former,2,0.34648750917077076,20001,4999,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT,IoT-23,CG-Former + Lcons,2,0.34648750917077076,20001,4999,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT,BoT-IoT,XGBoost,2,0.3047971036329822,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,
+TON_IoT,BoT-IoT,MLP,2,0.33176427509228945,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,
+TON_IoT,BoT-IoT,CG-Former,2,0.01859415407237191,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,
+TON_IoT,BoT-IoT,CG-Former + Lcons,2,0.01859415407237191,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,
+IoT-23,TON_IoT,XGBoost,2,0.002561337833874911,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,MLP,2,0.04523366956495008,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former,2,0.0792274980535755,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former + Lcons,2,0.03877361870137609,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,BoT-IoT,XGBoost,2,0.05797372986610291,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,MLP,2,-0.1949274657524004,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former,2,0.0338254876977057,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former + Lcons,2,0.019475225613352288,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,TON_IoT,XGBoost,2,0.0491823373734743,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,MLP,2,0.039366405961654194,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former,2,0.10400966816884803,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former + Lcons,2,0.10510409388275622,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,IoT-23,XGBoost,2,0.22164628964348385,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,MLP,2,0.21056513777203942,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former,2,0.2672387357766589,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former + Lcons,2,0.2634988600599281,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+IoT-23 + BoT-IoT,TON_IoT,XGBoost,2,0.005105597027707309,18982,4747,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R5
+IoT-23 + BoT-IoT,TON_IoT,MLP,2,0.1610075053486934,18982,4747,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former,2,0.08102849323490878,18982,4747,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former + Lcons,2,0.1647019168009303,18982,4747,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R5
+TON_IoT + BoT-IoT,IoT-23,XGBoost,2,-0.02133760514909807,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT + BoT-IoT,IoT-23,MLP,2,0.06259052201762039,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT + BoT-IoT,IoT-23,CG-Former,2,0.20562819732262516,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT + BoT-IoT,IoT-23,CG-Former + Lcons,2,0.20562819732262516,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,
+TON_IoT + IoT-23,BoT-IoT,XGBoost,2,0.022253323651936094,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,MLP,2,0.01259774919179932,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former,2,-0.017348443163420792,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former + Lcons,2,-0.0159444903138037,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,TON_IoT,XGBoost,3,0.9631991298064416,15050,3764,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,MLP,3,0.9231042306115046,15050,3764,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former,3,0.9474367552088353,15050,3764,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former + Lcons,3,0.9474367552088353,15050,3764,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+IoT-23,IoT-23,XGBoost,3,0.8591895806219644,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R5
+IoT-23,IoT-23,MLP,3,0.8153334229798018,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R5
+IoT-23,IoT-23,CG-Former,3,0.8162677202920589,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R5
+IoT-23,IoT-23,CG-Former + Lcons,3,0.816271569047253,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R5
+BoT-IoT,BoT-IoT,XGBoost,3,0.9919658724681503,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,MLP,3,0.9762976264450618,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former,3,0.9847396540442722,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former + Lcons,3,0.9847396540442722,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+TON_IoT,IoT-23,XGBoost,3,-0.24086933177167405,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,MLP,3,0.29812270286813963,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former,3,0.23437348338782643,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former + Lcons,3,0.2543000846756475,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,BoT-IoT,XGBoost,3,-0.01328610753587293,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,MLP,3,0.3511616456169571,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former,3,0.20846398206951722,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former + Lcons,3,0.5535814317208722,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+IoT-23,TON_IoT,XGBoost,3,0.0016967215096720192,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,MLP,3,0.10387205301249028,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former,3,0.005782503632661719,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former + Lcons,3,0.06959960689147522,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,BoT-IoT,XGBoost,3,0.03528977568517169,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,MLP,3,-0.34488071950694926,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former,3,0.039055558445725,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former + Lcons,3,0.31350238068248554,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,TON_IoT,XGBoost,3,0.04604217209809923,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,MLP,3,0.1020859000916207,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former,3,0.09242602667224818,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former + Lcons,3,0.09248067855466803,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,IoT-23,XGBoost,3,0.20525427888350106,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,MLP,3,0.09526454901471881,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former,3,0.21340285604416834,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former + Lcons,3,0.21340285604416834,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+IoT-23 + BoT-IoT,TON_IoT,XGBoost,3,0.015666864666400923,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,MLP,3,-0.009776286045932446,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former,3,0.15633167087860733,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former + Lcons,3,-0.014532524278145957,18984,4745,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+TON_IoT + BoT-IoT,IoT-23,XGBoost,3,-0.16858369754342273,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,MLP,3,-0.05383941640266157,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former,3,-0.04124551546638962,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former + Lcons,3,-0.06536798187251668,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,XGBoost,3,0.251314593254073,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,MLP,3,-0.0014093319773787873,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former,3,-0.08948525760922127,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former + Lcons,3,-0.0883374752521548,20001,4999,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,TON_IoT,XGBoost,4,0.9665631945087025,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,MLP,4,0.9296935038507387,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former,4,0.9343273181006131,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+TON_IoT,TON_IoT,CG-Former + Lcons,4,0.9343273181006131,15051,3763,18814,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Exploit|Malware|Recon|Spoof,
+IoT-23,IoT-23,XGBoost,4,0.8620688166239315,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,MLP,4,0.8097834656290119,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former,4,0.8266252316038895,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+IoT-23,IoT-23,CG-Former + Lcons,4,0.8240522051221859,8178,2044,10222,Benign|Recon|Exploit|Malware,Benign|Exploit|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,BoT-IoT,XGBoost,4,0.994397748895943,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,MLP,4,0.9720256697959596,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former,4,0.9723534913483931,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+BoT-IoT,BoT-IoT,CG-Former + Lcons,4,0.9723534913483931,4492,1123,5614,Benign|DoS|Recon|Malware,Benign|DoS|Malware|Recon,R1
+TON_IoT,IoT-23,XGBoost,4,-0.24959181218390789,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,MLP,4,0.20017764130898535,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former,4,0.22682739695337206,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,IoT-23,CG-Former + Lcons,4,0.2310282267775178,20000,5000,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT,BoT-IoT,XGBoost,4,-0.049946342391638233,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,MLP,4,0.3347227400764362,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former,4,0.19467598876856543,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT,BoT-IoT,CG-Former + Lcons,4,0.05564778386134295,20000,5000,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+IoT-23,TON_IoT,XGBoost,4,0.002185517901902677,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,MLP,4,0.007771345240178225,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former,4,-0.10282842488426452,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,TON_IoT,CG-Former + Lcons,4,-0.09110650543739872,16356,4088,20000,Benign|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23,BoT-IoT,XGBoost,4,0.02235970856492158,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,MLP,4,0.028650977902709422,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former,4,0.030629671516219682,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+IoT-23,BoT-IoT,CG-Former + Lcons,4,0.034156782935053503,16356,4088,11229,Benign|Recon|Exploit|Malware,Benign|DoS|Malware|Recon,R1|R3|R4|R5
+BoT-IoT,TON_IoT,XGBoost,4,0.04589382119678582,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,MLP,4,0.049911709678375396,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former,4,0.05381495076810981,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,TON_IoT,CG-Former + Lcons,4,0.05382327030766136,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1
+BoT-IoT,IoT-23,XGBoost,4,0.19163833757873405,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,MLP,4,0.27084165640469143,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former,4,0.2112133528021616,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+BoT-IoT,IoT-23,CG-Former + Lcons,4,0.21351115307818636,8984,2245,20000,Benign|DoS|Recon|Malware,Benign|Exploit|Malware|Recon,R1
+IoT-23 + BoT-IoT,TON_IoT,XGBoost,4,1.3075128398186248e-06,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,MLP,4,0.17065454196470453,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former,4,0.07051749513186122,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+IoT-23 + BoT-IoT,TON_IoT,CG-Former + Lcons,4,-0.09074607504409532,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware,Benign|DoS|Exploit|Malware|Recon|Spoof,R1|R3|R4|R5
+TON_IoT + BoT-IoT,IoT-23,XGBoost,4,-0.0482925711676547,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,MLP,4,0.0823970558350984,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former,4,0.09398393198898167,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + BoT-IoT,IoT-23,CG-Former + Lcons,4,0.05035094796650599,18983,4746,20000,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|Exploit|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,XGBoost,4,0.4196766419469643,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,MLP,4,0.0055908349500354,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former,4,0.4756230314952444,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1
+TON_IoT + IoT-23,BoT-IoT,CG-Former + Lcons,4,0.2522726215162225,19999,5001,11229,Benign|DoS|Recon|Exploit|Malware|Spoof,Benign|DoS|Malware|Recon,R1

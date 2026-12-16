@@ -17,7 +17,7 @@ The repository holds the `nsiot` package (data adapters, leakage-controlled spli
 
 Both notebooks are self-contained: their `%%writefile` cells write the same `nsiot/` package that is in this repository (the v6 notebook adds the E6 models; it reuses the same splits). The notebooks are stored without outputs.
 
-The CSV files in `results/` were transcribed from the Kaggle output viewer (run 4) and from the run log (run 5, files ending in `_from_log.csv`). `results/run4_2026-12-15/settings_log.md` lists the software versions and the settings logged by the run.
+The CSV files in `results/` were transcribed from the Kaggle output viewer (run 4) and from the run log (run 5, files ending in `_from_log.csv`). `results/run4_2026-12-15/settings_log.md` lists the software versions and the settings logged by the run. The original Kaggle output of both runs (split manifests, `provenance.json`, `settings_log.json`, `audit.json`, per-run CSVs and tables) is in `results/run4_2026-12-15/kaggle_output/` and `results/run5_2026-12-16/kaggle_output/`; the transcribed CSVs carry the same values in a wider layout.
 
 ## Repository layout
 
@@ -88,7 +88,7 @@ Four sources are third-party mirrors; we did not compare them with the original 
 
 ## Splits and manifests
 
-Splits are 60/20/20, stratified by attack family, with `random_state` equal to the seed (seeds 0–4). For every dataset and seed the run writes `manifests/{dataset}_seed{seed}.json` (sizes and SHA-256 of the train, validation and test index arrays) and `.npz` (the indices). These files are inside the Kaggle result zips and are **not yet included** in this repository. To add them:
+Splits are 60/20/20, stratified by attack family, with `random_state` equal to the seed (seeds 0–4). For every dataset and seed the run writes `manifests/{dataset}_seed{seed}.json` (sizes and SHA-256 of the train, validation and test index arrays) and `.npz` (the indices). The manifests of both runs are included in `results/run4_2026-12-15/kaggle_output/manifests/` and `results/run5_2026-12-16/kaggle_output/manifests/` (5 datasets × 5 seeds each); run 5 reuses the run 4 splits, so the two sets are identical. They were added from the Kaggle result zips with:
 
 ```bash
 python tools/import_kaggle_outputs.py --run4 nsiot_v4_results.zip --run5 nsiot_v6_results.zip

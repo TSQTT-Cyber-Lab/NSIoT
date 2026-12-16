@@ -1,0 +1,16 @@
+{
+ "dataset": "TON_IoT",
+ "seed": 2,
+ "train": {
+  "n": 22719,
+  "sha256": "62c0896516230f79300e7b5861eae9debc99a8d2d660b2bf11be87fa7c7d5d07"
+ },
+ "val": {
+  "n": 7573,
+  "sha256": "a6f4296357501c003f9c9abd827f0773428b0542a27a68e09b90dc1a8f176404"
+ },
+ "test": {
+  "n": 7574,
+  "sha256": "a49691aac27680a0dbef1bdbabf63b2db178ed65e480399e32aada03c9d4ed4a"
+ }
+}

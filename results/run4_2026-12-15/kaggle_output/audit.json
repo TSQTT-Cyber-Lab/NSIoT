@@ -1,0 +1,309 @@
+[
+ {
+  "dataset": "TON_IoT",
+  "raw": 211043,
+  "unmapped_native": {},
+  "duplicates_removed": 116569,
+  "conflicts_removed": 245,
+  "after_clean": 94229,
+  "families_kept": [
+   "Benign",
+   "DoS",
+   "Recon",
+   "Exploit",
+   "Malware",
+   "Spoof"
+  ],
+  "families_dropped_lt_min": {},
+  "native_counts_after_clean": {
+   "normal": 23668,
+   "injection": 19772,
+   "password": 15350,
+   "ddos": 11871,
+   "xss": 8652,
+   "dos": 7050,
+   "scanning": 4514,
+   "backdoor": 1966,
+   "mitm": 1033,
+   "ransomware": 353
+  },
+  "after_class_cap": 37866,
+  "used_e1": 37866,
+  "K": 6,
+  "family_counts_e1": {
+   "Exploit": 15000,
+   "DoS": 10000,
+   "Benign": 5000,
+   "Recon": 4514,
+   "Malware": 2319,
+   "Spoof": 1033
+  },
+  "groups": [
+   "AppDNS",
+   "AppHTTP",
+   "AppTLS",
+   "BwdVolume",
+   "ConnState",
+   "FwdVolume",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 33,
+  "notes": []
+ },
+ {
+  "dataset": "Edge-IIoTset",
+  "raw": 157800,
+  "unmapped_native": {},
+  "duplicates_removed": 156000,
+  "conflicts_removed": 80,
+  "after_clean": 1720,
+  "families_kept": [
+   "Benign",
+   "DoS",
+   "Recon",
+   "Exploit",
+   "Malware",
+   "Spoof"
+  ],
+  "families_dropped_lt_min": {},
+  "native_counts_after_clean": {
+   "vulnerability_scanner": 733,
+   "normal": 400,
+   "sql_injection": 156,
+   "mitm": 116,
+   "ddos_http": 115,
+   "backdoor": 91,
+   "xss": 37,
+   "ransomware": 28,
+   "uploading": 26,
+   "password": 11,
+   "port_scanning": 5,
+   "fingerprinting": 1,
+   "ddos_tcp": 1
+  },
+  "after_class_cap": 1720,
+  "used_e1": 1720,
+  "K": 6,
+  "family_counts_e1": {
+   "Recon": 739,
+   "Benign": 400,
+   "Exploit": 230,
+   "Malware": 119,
+   "Spoof": 116,
+   "DoS": 116
+  },
+  "groups": [
+   "AppDNS",
+   "AppHTTP",
+   "ConnState",
+   "OT_MQTT",
+   "OT_Modbus",
+   "PacketStats",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 37,
+  "notes": [
+   {
+    "edge_unique_rows_text": 1750,
+    "edge_unique_rows_value": 1750,
+    "edge_columns_multi_spelling(text_levels,value_levels)": {}
+   }
+  ]
+ },
+ {
+  "dataset": "BoT-IoT",
+  "raw": 90556,
+  "unmapped_native": {},
+  "duplicates_removed": 11268,
+  "conflicts_removed": 0,
+  "after_clean": 79288,
+  "families_kept": [
+   "Benign",
+   "DoS",
+   "Recon",
+   "Malware"
+  ],
+  "families_dropped_lt_min": {},
+  "native_counts_after_clean": {
+   "ddos": 27509,
+   "dos": 25949,
+   "reconnaissance": 25302,
+   "normal": 453,
+   "theft": 75
+  },
+  "after_class_cap": 15528,
+  "used_e1": 15528,
+  "K": 4,
+  "family_counts_e1": {
+   "DoS": 10000,
+   "Recon": 5000,
+   "Benign": 453,
+   "Malware": 75
+  },
+  "groups": [
+   "BwdVolume",
+   "ConnState",
+   "FwdVolume",
+   "HostContext",
+   "PacketStats",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 33,
+  "notes": [
+   {
+    "bot_rows_seen_per_category": {
+     "dos": 1650260,
+     "ddos": 1926624,
+     "normal": 477,
+     "reconnaissance": 91082,
+     "theft": 79
+    }
+   }
+  ]
+ },
+ {
+  "dataset": "IoT-23",
+  "raw": 1211383,
+  "unmapped_native": {},
+  "duplicates_removed": 1155105,
+  "conflicts_removed": 2795,
+  "after_clean": 53482,
+  "families_kept": [
+   "Benign",
+   "Recon",
+   "Exploit",
+   "Malware"
+  ],
+  "families_dropped_lt_min": {
+   "DoS": 1
+  },
+  "native_counts_after_clean": {
+   "partofahorizontalportscan": 29653,
+   "benign": 12421,
+   "attack": 5962,
+   "-": 4124,
+   "c&c": 1289,
+   "c&c-torii": 16,
+   "c&c-filedownload": 14,
+   "filedownload": 3
+  },
+  "after_class_cap": 20446,
+  "used_e1": 20446,
+  "K": 4,
+  "family_counts_e1": {
+   "Benign": 9124,
+   "Recon": 5000,
+   "Exploit": 5000,
+   "Malware": 1322
+  },
+  "groups": [
+   "BwdVolume",
+   "ConnState",
+   "FwdVolume",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 13,
+  "notes": [
+   {
+    "iot23_files_read": 10,
+    "iot23_files_skipped": {},
+    "iot23_label_counts": {
+     "malicious": 699324,
+     "benign": 488914,
+     "ddos": 14394,
+     "c&c": 6706,
+     "-": 1923,
+     "partofahorizontalportscan": 122
+    }
+   }
+  ]
+ },
+ {
+  "dataset": "CICIoT2023",
+  "raw": 297091,
+  "unmapped_native": {},
+  "duplicates_removed": 15083,
+  "conflicts_removed": 226,
+  "after_clean": 281782,
+  "families_kept": [
+   "Benign",
+   "DoS",
+   "Recon",
+   "Exploit",
+   "Malware",
+   "Spoof"
+  ],
+  "families_dropped_lt_min": {},
+  "native_counts_after_clean": {
+   "DDoS-ACK_Fragmentation": 10000,
+   "DDoS-HTTP_Flood": 10000,
+   "DDoS-SlowLoris": 10000,
+   "DDoS-ICMP_Fragmentation": 9999,
+   "DDoS-UDP_Fragmentation": 9996,
+   "Benign": 9996,
+   "DoS-HTTP_Flood": 9996,
+   "Mirai-greip_flood": 9993,
+   "VulnerabilityScan": 9993,
+   "Mirai-udpplain": 9990,
+   "DictionaryBruteForce": 9988,
+   "Mirai-greeth_flood": 9982,
+   "DNS_Spoofing": 9928,
+   "Recon-OSScan": 9910,
+   "Recon-HostDiscovery": 9870,
+   "Recon-PortScan": 9838,
+   "DDoS-RSTFINFLOOD": 9386,
+   "DDoS-SYN_Flood": 9348,
+   "MITM-ArpSpoofing": 9244,
+   "DoS-SYN_Flood": 9219,
+   "DDoS-PSHACK_FLOOD": 9005,
+   "DDoS-ICMP_Flood": 8939,
+   "DDoS-UDP_Flood": 8488,
+   "DoS-UDP_Flood": 8426,
+   "DDoS-TCP_Flood": 8257,
+   "DDoS-SynonymousIP_Flood": 7762,
+   "DoS-TCP_Flood": 7307,
+   "BrowserHijacking": 5734,
+   "CommandInjection": 5388,
+   "SqlInjection": 5244,
+   "XSS": 3842,
+   "Backdoor_Malware": 3200,
+   "Recon-PingSweep": 2262,
+   "Uploading_Attack": 1252
+  },
+  "after_class_cap": 160556,
+  "used_e1": 40000,
+  "K": 6,
+  "family_counts_e1": {
+   "DoS": 19931,
+   "Exploit": 6252,
+   "Recon": 5546,
+   "Malware": 4534,
+   "Spoof": 2491,
+   "Benign": 1246
+  },
+  "groups": [
+   "ConnState",
+   "FwdVolume",
+   "PacketStats",
+   "Protocol",
+   "Service",
+   "Temporal"
+  ],
+  "n_features": 39,
+  "notes": [
+   {
+    "cic_nonfinite_replaced": {
+     "Rate": 8
+    }
+   }
+  ]
+ }
+]

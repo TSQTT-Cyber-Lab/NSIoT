@@ -1,0 +1,157 @@
+{
+ "models": [
+  "CG-Former",
+  "CG-Former + Lcons",
+  "FT-Transformer",
+  "LightGBM",
+  "MLP",
+  "Random Forest",
+  "XGBoost"
+ ],
+ "datasets": [
+  "BoT-IoT",
+  "CICIoT2023",
+  "Edge-IIoTset",
+  "IoT-23",
+  "TON_IoT"
+ ],
+ "mean_rank": {
+  "CG-Former": 5.1,
+  "CG-Former + Lcons": 4.9,
+  "FT-Transformer": 6.0,
+  "LightGBM": 2.2,
+  "MLP": 6.0,
+  "Random Forest": 2.4,
+  "XGBoost": 1.4
+ },
+ "friedman_chi2": 24.279569892473127,
+ "friedman_p": 0.0004638879091720799,
+ "pairwise": [
+  {
+   "pair": "CG-Former vs CG-Former + Lcons",
+   "wilcoxon_p": 0.625,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.0
+  },
+  {
+   "pair": "CG-Former vs FT-Transformer",
+   "wilcoxon_p": 0.125,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.28
+  },
+  {
+   "pair": "CG-Former vs LightGBM",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.36
+  },
+  {
+   "pair": "CG-Former vs MLP",
+   "wilcoxon_p": 0.625,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.04
+  },
+  {
+   "pair": "CG-Former vs Random Forest",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "CG-Former vs XGBoost",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.36
+  },
+  {
+   "pair": "CG-Former + Lcons vs FT-Transformer",
+   "wilcoxon_p": 0.125,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.28
+  },
+  {
+   "pair": "CG-Former + Lcons vs LightGBM",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "CG-Former + Lcons vs MLP",
+   "wilcoxon_p": 0.125,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.12
+  },
+  {
+   "pair": "CG-Former + Lcons vs Random Forest",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "CG-Former + Lcons vs XGBoost",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "FT-Transformer vs LightGBM",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.44
+  },
+  {
+   "pair": "FT-Transformer vs MLP",
+   "wilcoxon_p": 1.0,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.12
+  },
+  {
+   "pair": "FT-Transformer vs Random Forest",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.44
+  },
+  {
+   "pair": "FT-Transformer vs XGBoost",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.44
+  },
+  {
+   "pair": "LightGBM vs MLP",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.36
+  },
+  {
+   "pair": "LightGBM vs Random Forest",
+   "wilcoxon_p": 0.3125,
+   "holm_p": 1.0,
+   "cliffs_delta": 0.12
+  },
+  {
+   "pair": "LightGBM vs XGBoost",
+   "wilcoxon_p": 0.1875,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.12
+  },
+  {
+   "pair": "MLP vs Random Forest",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.28
+  },
+  {
+   "pair": "MLP vs XGBoost",
+   "wilcoxon_p": 0.0625,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.36
+  },
+  {
+   "pair": "Random Forest vs XGBoost",
+   "wilcoxon_p": 0.1875,
+   "holm_p": 1.0,
+   "cliffs_delta": -0.2
+  }
+ ]
+}

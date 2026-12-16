@@ -1,0 +1,16 @@
+{
+ "dataset": "CICIoT2023",
+ "seed": 4,
+ "train": {
+  "n": 24000,
+  "sha256": "16ac8d69557e2073bd2b4fdb7fac6b06e16e8220ad367ed312cfc8fc259661cc"
+ },
+ "val": {
+  "n": 8000,
+  "sha256": "c428b316338efac880be1b541df716f2cf07559314e3e028512ea85a27703896"
+ },
+ "test": {
+  "n": 8000,
+  "sha256": "bf804f6233ec56297991942c8f9711f3042855b486158257a07de712ffe9ab32"
+ }
+}

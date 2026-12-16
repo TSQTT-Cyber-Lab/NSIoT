@@ -1,0 +1,126 @@
+dataset,seed,flow_level,rule,body,support,confidence,excludes_present_family,accepted
+TON_IoT,0,True,R1,ICMP,41,0.975609756097561,True,False
+TON_IoT,0,True,R2,ARP,0,,True,False
+TON_IoT,0,True,R3,non-TCP,4210,0.8724465558194774,True,False
+TON_IoT,0,True,R4,zero payload,10011,0.8881230646289082,True,False
+TON_IoT,0,True,R5,unanswered/rejected,9900,0.8375757575757575,True,False
+TON_IoT,1,True,R1,ICMP,44,1.0,True,True
+TON_IoT,1,True,R2,ARP,0,,True,False
+TON_IoT,1,True,R3,non-TCP,4261,0.8772588594226708,True,False
+TON_IoT,1,True,R4,zero payload,9939,0.8856021732568669,True,False
+TON_IoT,1,True,R5,unanswered/rejected,9883,0.835373874329657,True,False
+TON_IoT,2,True,R1,ICMP,45,0.9777777777777777,True,False
+TON_IoT,2,True,R2,ARP,0,,True,False
+TON_IoT,2,True,R3,non-TCP,4250,0.8729411764705882,True,False
+TON_IoT,2,True,R4,zero payload,9952,0.8885651125401929,True,False
+TON_IoT,2,True,R5,unanswered/rejected,9861,0.8405841192576817,True,False
+TON_IoT,3,True,R1,ICMP,52,0.9807692307692307,True,False
+TON_IoT,3,True,R2,ARP,0,,True,False
+TON_IoT,3,True,R3,non-TCP,4193,0.8726448843310279,True,False
+TON_IoT,3,True,R4,zero payload,10025,0.8879800498753118,True,False
+TON_IoT,3,True,R5,unanswered/rejected,9929,0.8356329942592406,True,False
+TON_IoT,4,True,R1,ICMP,62,0.9838709677419355,True,False
+TON_IoT,4,True,R2,ARP,0,,True,False
+TON_IoT,4,True,R3,non-TCP,4180,0.8744019138755981,True,False
+TON_IoT,4,True,R4,zero payload,10011,0.889821196683648,True,False
+TON_IoT,4,True,R5,unanswered/rejected,9893,0.8398867886384312,True,False
+Edge-IIoTset,0,False,R1,ICMP,0,,True,False
+Edge-IIoTset,0,False,R2,ARP,1,1.0,True,False
+Edge-IIoTset,0,False,R3,non-TCP,86,1.0,True,True
+Edge-IIoTset,0,False,R4,zero payload,0,,True,False
+Edge-IIoTset,0,False,R5,unanswered/rejected,0,,True,False
+Edge-IIoTset,1,False,R1,ICMP,0,,True,False
+Edge-IIoTset,1,False,R2,ARP,2,1.0,True,False
+Edge-IIoTset,1,False,R3,non-TCP,90,1.0,True,True
+Edge-IIoTset,1,False,R4,zero payload,0,,True,False
+Edge-IIoTset,1,False,R5,unanswered/rejected,0,,True,False
+Edge-IIoTset,2,False,R1,ICMP,0,,True,False
+Edge-IIoTset,2,False,R2,ARP,1,1.0,True,False
+Edge-IIoTset,2,False,R3,non-TCP,87,1.0,True,True
+Edge-IIoTset,2,False,R4,zero payload,0,,True,False
+Edge-IIoTset,2,False,R5,unanswered/rejected,0,,True,False
+Edge-IIoTset,3,False,R1,ICMP,0,,True,False
+Edge-IIoTset,3,False,R2,ARP,2,1.0,True,False
+Edge-IIoTset,3,False,R3,non-TCP,96,1.0,True,True
+Edge-IIoTset,3,False,R4,zero payload,0,,True,False
+Edge-IIoTset,3,False,R5,unanswered/rejected,0,,True,False
+Edge-IIoTset,4,False,R1,ICMP,0,,True,False
+Edge-IIoTset,4,False,R2,ARP,1,1.0,True,False
+Edge-IIoTset,4,False,R3,non-TCP,90,1.0,True,True
+Edge-IIoTset,4,False,R4,zero payload,0,,True,False
+Edge-IIoTset,4,False,R5,unanswered/rejected,0,,True,False
+BoT-IoT,0,True,R1,ICMP,116,1.0,True,True
+BoT-IoT,0,True,R2,ARP,33,0.9393939393939394,True,False
+BoT-IoT,0,True,R3,non-TCP,6895,1.0,False,False
+BoT-IoT,0,True,R4,zero payload,0,,False,False
+BoT-IoT,0,True,R5,unanswered/rejected,8875,1.0,False,False
+BoT-IoT,1,True,R1,ICMP,142,1.0,True,True
+BoT-IoT,1,True,R2,ARP,40,0.925,True,False
+BoT-IoT,1,True,R3,non-TCP,6919,1.0,False,False
+BoT-IoT,1,True,R4,zero payload,0,,False,False
+BoT-IoT,1,True,R5,unanswered/rejected,8895,1.0,False,False
+BoT-IoT,2,True,R1,ICMP,133,1.0,True,True
+BoT-IoT,2,True,R2,ARP,39,0.9230769230769231,True,False
+BoT-IoT,2,True,R3,non-TCP,6894,1.0,False,False
+BoT-IoT,2,True,R4,zero payload,0,,False,False
+BoT-IoT,2,True,R5,unanswered/rejected,8885,1.0,False,False
+BoT-IoT,3,True,R1,ICMP,129,1.0,True,True
+BoT-IoT,3,True,R2,ARP,37,0.9459459459459459,True,False
+BoT-IoT,3,True,R3,non-TCP,6910,1.0,False,False
+BoT-IoT,3,True,R4,zero payload,0,,False,False
+BoT-IoT,3,True,R5,unanswered/rejected,8914,1.0,False,False
+BoT-IoT,4,True,R1,ICMP,125,1.0,True,True
+BoT-IoT,4,True,R2,ARP,36,0.9166666666666666,True,False
+BoT-IoT,4,True,R3,non-TCP,6870,1.0,False,False
+BoT-IoT,4,True,R4,zero payload,0,,False,False
+BoT-IoT,4,True,R5,unanswered/rejected,8879,1.0,False,False
+IoT-23,0,True,R1,ICMP,324,1.0,True,True
+IoT-23,0,True,R2,ARP,0,,True,False
+IoT-23,0,True,R3,non-TCP,2036,1.0,True,True
+IoT-23,0,True,R4,zero payload,5079,0.9958653278204371,True,True
+IoT-23,0,True,R5,unanswered/rejected,5424,1.0,True,True
+IoT-23,1,True,R1,ICMP,320,1.0,True,True
+IoT-23,1,True,R2,ARP,0,,True,False
+IoT-23,1,True,R3,non-TCP,1979,1.0,True,True
+IoT-23,1,True,R4,zero payload,5090,0.9950884086444007,True,True
+IoT-23,1,True,R5,unanswered/rejected,5435,1.0,True,True
+IoT-23,2,True,R1,ICMP,333,1.0,True,True
+IoT-23,2,True,R2,ARP,0,,True,False
+IoT-23,2,True,R3,non-TCP,2034,1.0,True,True
+IoT-23,2,True,R4,zero payload,5096,0.994701726844584,True,False
+IoT-23,2,True,R5,unanswered/rejected,5421,1.0,True,True
+IoT-23,3,True,R1,ICMP,337,1.0,True,True
+IoT-23,3,True,R2,ARP,0,,True,False
+IoT-23,3,True,R3,non-TCP,2008,1.0,True,True
+IoT-23,3,True,R4,zero payload,5069,0.9956598934701124,True,True
+IoT-23,3,True,R5,unanswered/rejected,5403,1.0,True,True
+IoT-23,4,True,R1,ICMP,336,1.0,True,True
+IoT-23,4,True,R2,ARP,0,,True,False
+IoT-23,4,True,R3,non-TCP,2019,1.0,True,True
+IoT-23,4,True,R4,zero payload,5098,0.9956845821890937,True,True
+IoT-23,4,True,R5,unanswered/rejected,5452,1.0,True,True
+CICIoT2023,0,False,R1,ICMP,834,0.9580335731414868,True,False
+CICIoT2023,0,False,R2,ARP,161,0.031055900621118012,True,False
+CICIoT2023,0,False,R3,non-TCP,3932,0.9768565615462869,True,False
+CICIoT2023,0,False,R4,zero payload,0,,True,False
+CICIoT2023,0,False,R5,unanswered/rejected,0,,True,False
+CICIoT2023,1,False,R1,ICMP,858,0.951048951048951,True,False
+CICIoT2023,1,False,R2,ARP,151,0.033112582781456956,True,False
+CICIoT2023,1,False,R3,non-TCP,3881,0.9780984282401443,True,False
+CICIoT2023,1,False,R4,zero payload,0,,True,False
+CICIoT2023,1,False,R5,unanswered/rejected,0,,True,False
+CICIoT2023,2,False,R1,ICMP,874,0.9576659038901602,True,False
+CICIoT2023,2,False,R2,ARP,154,0.025974025974025976,True,False
+CICIoT2023,2,False,R3,non-TCP,3968,0.9758064516129032,True,False
+CICIoT2023,2,False,R4,zero payload,0,,True,False
+CICIoT2023,2,False,R5,unanswered/rejected,0,,True,False
+CICIoT2023,3,False,R1,ICMP,850,0.9658823529411765,True,False
+CICIoT2023,3,False,R2,ARP,177,0.011299435028248588,True,False
+CICIoT2023,3,False,R3,non-TCP,3897,0.9758788811906595,True,False
+CICIoT2023,3,False,R4,zero payload,0,,True,False
+CICIoT2023,3,False,R5,unanswered/rejected,0,,True,False
+CICIoT2023,4,False,R1,ICMP,896,0.9620535714285714,True,False
+CICIoT2023,4,False,R2,ARP,165,0.01818181818181818,True,False
+CICIoT2023,4,False,R3,non-TCP,3918,0.9762633996937213,True,False
+CICIoT2023,4,False,R4,zero payload,0,,True,False
+CICIoT2023,4,False,R5,unanswered/rejected,0,,True,False

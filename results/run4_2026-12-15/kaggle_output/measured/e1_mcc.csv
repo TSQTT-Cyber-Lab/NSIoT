@@ -1,0 +1,36 @@
+model,dataset,mean,ci95,seeds
+CG-Former,BoT-IoT,0.997,0.001,5
+CG-Former,CICIoT2023,0.773,0.013,5
+CG-Former,Edge-IIoTset,0.845,0.061,5
+CG-Former,IoT-23,0.818,0.005,5
+CG-Former,TON_IoT,0.942,0.014,5
+CG-Former + Lcons,BoT-IoT,0.997,0.001,5
+CG-Former + Lcons,CICIoT2023,0.773,0.013,5
+CG-Former + Lcons,Edge-IIoTset,0.870,0.052,5
+CG-Former + Lcons,IoT-23,0.822,0.014,5
+CG-Former + Lcons,TON_IoT,0.940,0.014,5
+FT-Transformer,BoT-IoT,0.998,0.001,5
+FT-Transformer,CICIoT2023,0.765,0.010,5
+FT-Transformer,Edge-IIoTset,0.534,0.406,5
+FT-Transformer,IoT-23,0.817,0.006,5
+FT-Transformer,TON_IoT,0.888,0.015,5
+LightGBM,BoT-IoT,0.999,0.001,5
+LightGBM,CICIoT2023,0.804,0.007,5
+LightGBM,Edge-IIoTset,0.967,0.015,5
+LightGBM,IoT-23,0.862,0.006,5
+LightGBM,TON_IoT,0.969,0.002,5
+MLP,BoT-IoT,0.997,0.001,5
+MLP,CICIoT2023,0.760,0.015,5
+MLP,Edge-IIoTset,0.849,0.059,5
+MLP,IoT-23,0.820,0.006,5
+MLP,TON_IoT,0.881,0.002,5
+Random Forest,BoT-IoT,0.999,0.001,5
+Random Forest,CICIoT2023,0.802,0.004,5
+Random Forest,Edge-IIoTset,0.967,0.010,5
+Random Forest,IoT-23,0.843,0.003,5
+Random Forest,TON_IoT,0.965,0.002,5
+XGBoost,BoT-IoT,0.999,0.001,5
+XGBoost,CICIoT2023,0.804,0.005,5
+XGBoost,Edge-IIoTset,0.967,0.013,5
+XGBoost,IoT-23,0.866,0.006,5
+XGBoost,TON_IoT,0.970,0.003,5

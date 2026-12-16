@@ -1,0 +1,16 @@
+model,dataset,mean,ci95,seeds
+FT-Transformer (d=64),BoT-IoT,0.998,0.001,5
+FT-Transformer (d=64),CICIoT2023,0.773,0.012,5
+FT-Transformer (d=64),Edge-IIoTset,0.882,0.039,5
+FT-Transformer (d=64),IoT-23,0.819,0.006,5
+FT-Transformer (d=64),TON_IoT,0.912,0.026,5
+XGBoost,BoT-IoT,0.999,0.001,5
+XGBoost,CICIoT2023,0.804,0.005,5
+XGBoost,Edge-IIoTset,0.967,0.013,5
+XGBoost,IoT-23,0.866,0.006,5
+XGBoost,TON_IoT,0.970,0.003,5
+XGBoost (class-weighted),BoT-IoT,0.999,0.001,5
+XGBoost (class-weighted),CICIoT2023,0.799,0.005,5
+XGBoost (class-weighted),Edge-IIoTset,0.966,0.015,5
+XGBoost (class-weighted),IoT-23,0.834,0.005,5
+XGBoost (class-weighted),TON_IoT,0.972,0.002,5

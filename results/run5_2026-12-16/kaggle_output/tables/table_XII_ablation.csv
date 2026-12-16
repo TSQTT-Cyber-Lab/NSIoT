@@ -1,0 +1,11 @@
+dataset,model,variant,mcc,ci95,violations,changed_by_projection,seeds
+BoT-IoT,XGBoost,base,0.9992,0.0009,0.0000,0.0000,5
+BoT-IoT,XGBoost,projection,0.9992,0.0009,0.0000,0.0000,5
+CICIoT2023,XGBoost,base,0.8036,0.0055,0.0000,0.0000,5
+CICIoT2023,XGBoost,projection,0.8036,0.0055,0.0000,0.0000,5
+Edge-IIoTset,XGBoost,base,0.9667,0.0130,0.0000,0.0000,5
+Edge-IIoTset,XGBoost,projection,0.9667,0.0130,0.0000,0.0000,5
+IoT-23,XGBoost,base,0.8659,0.0057,0.0015,0.0015,5
+IoT-23,XGBoost,projection,0.8639,0.0072,0.0000,0.0015,5
+TON_IoT,XGBoost,base,0.9703,0.0026,0.0000,0.0000,5
+TON_IoT,XGBoost,projection,0.9703,0.0026,0.0000,0.0000,5
