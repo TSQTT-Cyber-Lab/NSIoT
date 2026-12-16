@@ -1,0 +1,19 @@
+dataset,rule,support,confidence,accepted,note
+TON_IoT,R1,41,0.9756,no,
+TON_IoT,R2,0,,no,
+TON_IoT,R3,4210,0.8724,no,
+TON_IoT,R4,10011,0.8881,no,
+TON_IoT,R5,9900,0.8376,no,
+Edge-IIoTset,R2,1,1.0,no,support<30
+Edge-IIoTset,R3,86,1.0,yes,
+BoT-IoT,R1,116,1.0,yes,
+BoT-IoT,R2,33,0.9394,no,
+BoT-IoT,R3,6895,1.0,no,excludes no family present
+BoT-IoT,R5,8875,1.0,no,excludes no family present
+IoT-23,R1,324,1.0,yes,
+IoT-23,R3,2036,1.0,yes,
+IoT-23,R4,5079,0.995865,yes,
+IoT-23,R5,5424,1.0,yes,
+CICIoT2023,R1,834,0.958,no,
+CICIoT2023,R2,161,0.031,no,
+CICIoT2023,R3,3932,0.9769,no,

@@ -1,0 +1,6 @@
+dataset,raw_rows,duplicates_removed,conflicts_removed,rows_used,K,families_dropped
+TON_IoT,211043,116569,245,37866,6,
+Edge-IIoTset,157800,156000,80,1720,6,
+BoT-IoT,90556,11268,0,15528,4,
+IoT-23,1211383,1155105,2795,20446,4,DoS(1 row)
+CICIoT2023,297091,15083,226,40000,6,

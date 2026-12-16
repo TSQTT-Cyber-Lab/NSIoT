@@ -1,0 +1,101 @@
+{
+  "description": "Native attack label -> unified attack family (Benign, DoS, Recon, Exploit, Malware, Spoof). Generated from nsiot/adapters.py (FAMILY_MAP, family_iot23, family_cic); the code is authoritative. Labels not matched are dropped (NaN).",
+  "families": [
+    "Benign",
+    "DoS",
+    "Recon",
+    "Exploit",
+    "Malware",
+    "Spoof"
+  ],
+  "table_mappings": {
+    "TON_IoT": {
+      "normal": "Benign",
+      "dos": "DoS",
+      "ddos": "DoS",
+      "scanning": "Recon",
+      "injection": "Exploit",
+      "xss": "Exploit",
+      "password": "Exploit",
+      "ransomware": "Malware",
+      "backdoor": "Malware",
+      "mitm": "Spoof"
+    },
+    "Edge-IIoTset": {
+      "normal": "Benign",
+      "ddos_udp": "DoS",
+      "ddos_icmp": "DoS",
+      "ddos_tcp": "DoS",
+      "ddos_http": "DoS",
+      "port_scanning": "Recon",
+      "fingerprinting": "Recon",
+      "vulnerability_scanner": "Recon",
+      "sql_injection": "Exploit",
+      "xss": "Exploit",
+      "password": "Exploit",
+      "uploading": "Exploit",
+      "backdoor": "Malware",
+      "ransomware": "Malware",
+      "mitm": "Spoof"
+    },
+    "BoT-IoT": {
+      "normal": "Benign",
+      "dos": "DoS",
+      "ddos": "DoS",
+      "reconnaissance": "Recon",
+      "theft": "Malware"
+    }
+  },
+  "rule_mappings": {
+    "IoT-23": [
+      {
+        "if": "label is 'benign' or '-' or starts with 'benign'",
+        "family": "Benign"
+      },
+      {
+        "if": "label contains 'portscan'",
+        "family": "Recon"
+      },
+      {
+        "if": "label contains 'ddos'",
+        "family": "DoS"
+      },
+      {
+        "if": "label contains any of 'c&c','okiru','torii','filedownload','mirai','heartbeat'",
+        "family": "Malware"
+      },
+      {
+        "if": "label is 'attack' or ends with '-attack'",
+        "family": "Exploit"
+      }
+    ],
+    "CICIoT2023": [
+      {
+        "if": "label starts with 'benign'",
+        "family": "Benign"
+      },
+      {
+        "if": "label starts with 'ddos' or 'dos'",
+        "family": "DoS"
+      },
+      {
+        "if": "label starts with 'recon' or 'vulnerabilityscan'",
+        "family": "Recon"
+      },
+      {
+        "if": "label starts with 'sqlinjection','xss','commandinjection','dictionarybruteforce','browserhijacking','uploading'",
+        "family": "Exploit"
+      },
+      {
+        "if": "label starts with 'backdoor' or 'mirai'",
+        "family": "Malware",
+        "note": "Mirai flood classes are mapped to Malware (marked for author confirmation in the code)"
+      },
+      {
+        "if": "label contains 'spoof'",
+        "family": "Spoof"
+      }
+    ]
+  },
+  "rule_order": "rules are applied top to bottom; first match wins (case-insensitive)"
+}

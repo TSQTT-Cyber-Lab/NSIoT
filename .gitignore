@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+cache/
+data_cache/
+results_local/
+nsiot_v4/
+nsiot_v6/
+tests/smoke_out/
+tests/smoke_raw/
+*.zip
+# raw datasets are never committed
+*.pcap
+*.pcap.csv
+conn.log.labeled
+data/raw/

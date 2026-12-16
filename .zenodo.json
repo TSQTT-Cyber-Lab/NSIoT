@@ -1,0 +1,17 @@
+{
+  "title": "NSIoT: code and results for a leakage-controlled evaluation of an ontology-constrained concept-token Transformer for IoT/IIoT intrusion detection",
+  "upload_type": "software",
+  "description": "Code, Kaggle notebooks, label mapping, provenance record with per-file SHA-256, and result tables for the paper 'A Leakage-Controlled Evaluation of an Ontology-Constrained Concept-Token Transformer for IoT/IIoT Intrusion Detection on Five Benchmarks'. No dataset is redistributed.",
+  "creators": [
+    {"name": "Phan, Thanh Son", "affiliation": "Victoria Pacific University, Khanh Hoa, Vietnam", "orcid": "0009-0000-6110-2586"},
+    {"name": "Truong, Phi Ho", "affiliation": "Faculty of Information Technology - Cyber Warfare, Telecommunications University, Vietnam"},
+    {"name": "Ha, Van Muon", "affiliation": "Faculty of Information Technology - Cyber Warfare, Telecommunications University, Vietnam"}
+  ],
+  "keywords": ["intrusion detection", "neuro-symbolic AI", "ontology", "IoT security", "data leakage"],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {"identifier": "https://github.com/TSQTT-Cyber-Lab/NSIoT", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}

@@ -1,0 +1,30 @@
+dataset,noise,level,model,mcc,ci95,seeds
+CICIoT2023,feature,0.00,CG-Former,0.773,0.013,5
+CICIoT2023,feature,0.00,MLP (log input),0.760,0.015,5
+CICIoT2023,feature,0.00,XGBoost,0.804,0.005,5
+CICIoT2023,feature,0.25,CG-Former,0.666,0.051,5
+CICIoT2023,feature,0.25,MLP (log input),0.688,0.011,5
+CICIoT2023,feature,0.25,XGBoost,0.576,0.010,5
+CICIoT2023,feature,0.50,CG-Former,0.578,0.073,5
+CICIoT2023,feature,0.50,MLP (log input),0.556,0.028,5
+CICIoT2023,feature,0.50,XGBoost,0.491,0.008,5
+CICIoT2023,feature,1.00,CG-Former,0.395,0.059,5
+CICIoT2023,feature,1.00,MLP (log input),0.357,0.038,5
+CICIoT2023,feature,1.00,XGBoost,0.391,0.012,5
+CICIoT2023,label,0.10,CG-Former,0.777,0.004,5
+CICIoT2023,label,0.10,MLP (log input),0.762,0.012,5
+CICIoT2023,label,0.10,XGBoost,0.803,0.005,5
+CICIoT2023,label,0.20,CG-Former,0.768,0.011,5
+CICIoT2023,label,0.20,MLP (log input),0.761,0.005,5
+CICIoT2023,label,0.20,XGBoost,0.795,0.006,5
+CICIoT2023,label,0.30,CG-Former,0.759,0.006,5
+CICIoT2023,label,0.30,MLP (log input),0.756,0.007,5
+CICIoT2023,label,0.30,XGBoost,0.787,0.006,5
+IoT-23,feature,0.00,CG-Former,0.818,0.005,5
+IoT-23,feature,0.00,CG-Former + Lcons,0.822,0.014,5
+IoT-23,feature,0.00,MLP (log input),0.820,0.006,5
+IoT-23,feature,0.00,XGBoost,0.866,0.006,5
+IoT-23,feature,0.25,CG-Former,0.817,0.005,5
+IoT-23,feature,0.25,CG-Former + Lcons,0.819,0.009,5
+IoT-23,feature,0.25,MLP (log input),0.818,0.005,5
+IoT-23,feature,0.25,XGBoost,0.768,0.009,5

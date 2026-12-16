@@ -1,0 +1,4 @@
+dataset,mcc_naive_split,test_rows_seen_in_train,seeds,mcc_dedup_E1_XGBoost
+Edge-IIoTset,0.8569,0.9883,3,0.9667
+IoT-23,0.9048,0.6591,3,0.8659
+TON_IoT,0.9833,0.5175,3,0.9703

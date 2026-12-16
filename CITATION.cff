@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the archived software."
+title: "NSIoT: code and results for a leakage-controlled evaluation of an ontology-constrained concept-token Transformer for IoT/IIoT intrusion detection"
+type: software
+authors:
+  - family-names: Phan
+    given-names: Thanh Son
+    affiliation: "Victoria Pacific University, Khanh Hoa, Vietnam"
+    orcid: "https://orcid.org/0009-0000-6110-2586"
+  - family-names: Truong
+    given-names: Phi Ho
+    affiliation: "Faculty of Information Technology - Cyber Warfare, Telecommunications University, Vietnam"
+  - family-names: Ha
+    given-names: Van Muon
+    affiliation: "Faculty of Information Technology - Cyber Warfare, Telecommunications University, Vietnam"
+repository-code: "https://github.com/TSQTT-Cyber-Lab/NSIoT"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+keywords:
+  - intrusion detection
+  - neuro-symbolic AI
+  - ontology
+  - IoT security
+  - data leakage
+preferred-citation:
+  type: article
+  title: "A Leakage-Controlled Evaluation of an Ontology-Constrained Concept-Token Transformer for IoT/IIoT Intrusion Detection on Five Benchmarks"
+  authors:
+    - family-names: Phan
+      given-names: Thanh Son
+    - family-names: Truong
+      given-names: Phi Ho
+    - family-names: Ha
+      given-names: Van Muon
+  journal: "Journal of Science and Technology on Information Security"
+  year: 2026
+  # volume, issue, pages and DOI: add after acceptance

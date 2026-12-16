@@ -1,0 +1,8 @@
+model,tokens,params_or_tree_nodes,latency_ms_per_row,train_s_mean,epochs_mean,note
+CG-Former,10,73387.6,0.0254,40.23,15.16,
+CG-Former + Lcons,10,73387.6,0.0256,41.67,16.0,
+FT-Transformer,40,20549.2,0.0532,82.63,13.12,
+MLP,0,50414.56,0.0015,4.16,17.08,
+LightGBM,,n/a (in 'stop' column),0.0639,2.625,,train_s taken from shifted 'epochs' column
+Random Forest,,n/a (in 'stop' column),0.0816,3.749,,train_s taken from shifted 'epochs' column
+XGBoost,,n/a (in 'stop' column),0.0145,2.710,,train_s taken from shifted 'epochs' column
