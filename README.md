@@ -110,4 +110,4 @@ See `CITATION.cff`. The DOI will be added after the archived release is created.
 
 ## License
 
-MIT (see `LICENSE`). The license choice is provisional and may be changed by the authors before the first release.
+MIT (see `LICENSE`).
