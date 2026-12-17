@@ -17,7 +17,7 @@ repository-code: "https://github.com/TSQTT-Cyber-Lab/NSIoT"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-16"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+doi: "10.5281/zenodo.25310176"
 keywords:
   - intrusion detection
   - neuro-symbolic AI
