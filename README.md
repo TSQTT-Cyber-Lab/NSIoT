@@ -106,7 +106,7 @@ The tool copies the manifests, `provenance.json`, `settings_log.json`, `audit.js
 
 ## Citation
 
-See `CITATION.cff`. The DOI will be added after the archived release is created.
+The code and results are archived on Zenodo: [https://doi.org/10.5281/zenodo.25310176](https://doi.org/10.5281/zenodo.25310176). See `CITATION.cff` for the citation entry.
 
 ## License
 
